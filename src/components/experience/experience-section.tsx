@@ -32,7 +32,7 @@ export function ExperienceSection() {
 
             {roles.map((r) => (
               <motion.li
-                key={r.org}
+                key={`${r.org}-${r.title}`}
                 initial={reduce ? false : { opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.4 }}

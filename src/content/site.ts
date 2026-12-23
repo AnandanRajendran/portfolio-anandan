@@ -10,7 +10,7 @@ export const site = {
   linkedin: "https://www.linkedin.com/in/anandanrajendran/",
   resume: "/resume.pdf",
   // Set to true once public/resume.pdf is in place. Shows the links in the hero and contact card.
-  showResume: false,
+  showResume: true,
   // Flip to false to anonymise client names (e.g. Sreedhareeyam) everywhere.
   showClientNames: true,
 } as const;

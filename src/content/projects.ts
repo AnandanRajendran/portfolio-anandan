@@ -57,7 +57,7 @@ export const projects: Project[] = [
     title: "Regional-language PDF pipeline",
     overlay: "Scanned PDFs in. Clean tables out.",
     problem: "Turn scanned regional-language PDFs into tested tables in a cloud warehouse.",
-    role: "Personal project",
+    role: "Built at Faircode",
     facts: [
       "pdfplumber parsing with OCR for regional scripts",
       "Airflow DAGs replace manual runs",

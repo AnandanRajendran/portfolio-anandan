@@ -1,6 +1,6 @@
 import { site } from "@/content/site";
 
-// Sources: resume (2026-12-14 copy) and GitHub repo creation dates.
+// Sources: resume (2026-12-15 copy) and GitHub repo creation dates.
 export type Role = {
   dates: string;
   org: string;
@@ -13,9 +13,9 @@ export type Role = {
 
 export const roles: Role[] = [
   {
-    dates: "Dec 2025 - Present",
+    dates: "Mar 2026 - Present",
     org: "Faircode",
-    title: "Data Analyst Trainee, then Junior Data Engineer",
+    title: "Junior Data Engineer",
     current: true,
     lines: [
       site.showClientNames
@@ -25,6 +25,16 @@ export const roles: Role[] = [
     ],
     stack: ["ClickHouse", "Superset", "SAP HANA", "MongoDB"],
     link: { label: "See the project", href: "#work" },
+  },
+  {
+    dates: "Dec 2025 - Feb 2026",
+    org: "Faircode",
+    title: "Data Analyst Trainee",
+    lines: [
+      "Built Python pipelines that read regional-language PDFs with OCR and load clean, tested tables into Snowflake.",
+      "Scheduled them with Airflow and built Power BI dashboards on top.",
+    ],
+    stack: ["Python", "Airflow", "dbt", "Snowflake", "AWS S3", "Power BI"],
   },
   {
     dates: "Apr 2025 - Nov 2025",
@@ -49,6 +59,6 @@ export const roles: Role[] = [
 ];
 
 export const education = [
-  { degree: "MCA, Cloud Computing", school: "Jain University", dates: "2026 - Present" },
+  { degree: "MCA, Cloud Computing", school: "Jain University", dates: "2026 - 2028 (expected)" },
   { degree: "BCA", school: "University of Calicut", dates: "2021 - 2024" },
 ];
