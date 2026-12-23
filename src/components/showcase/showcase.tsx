@@ -28,7 +28,7 @@ function Screen({ id, active }: { id: ProjectId; active: boolean }) {
     case "warehouse":
       return <WarehouseScreen active={active} />;
     case "tradeflow":
-      return <TradeflowScreen active={active} />;
+      return <TradeflowScreen />;
     case "pdf":
       return <PdfScreen active={active} />;
     case "news":

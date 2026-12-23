@@ -1,4 +1,5 @@
-import { ArrowUpRight, LockSimple } from "@phosphor-icons/react";
+import Link from "next/link";
+import { ArrowRight, ArrowUpRight, LockSimple } from "@phosphor-icons/react";
 import type { Project } from "@/content/projects";
 
 export function ProjectDetails({ project }: { project: Project }) {
@@ -24,6 +25,15 @@ export function ProjectDetails({ project }: { project: Project }) {
           </span>
         ))}
       </div>
+      {project.caseStudy && (
+        <Link
+          href={project.caseStudy}
+          className="inline-flex w-fit items-center gap-1.5 text-[14px] font-medium text-accent-text underline-offset-4 hover:underline"
+        >
+          Read the case study
+          <ArrowRight weight="bold" className="size-3.5" />
+        </Link>
+      )}
       {project.link ? (
         <a
           href={project.link.href}

@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useTheme } from "next-themes";
 import { motion, useReducedMotion } from "motion/react";
 import { Moon, Sun } from "@phosphor-icons/react";
@@ -36,23 +37,23 @@ export function Nav() {
         aria-label="Primary"
         className="flex h-14 w-full max-w-3xl items-center gap-1 rounded-2xl border border-line bg-card/75 py-2 pl-2 pr-2 shadow-[var(--shadow)] backdrop-blur-xl"
       >
-        <a
-          href="#top"
-          aria-label={`${site.name}, back to top`}
+        <Link
+          href="/#top"
+          aria-label={`${site.name}, home`}
           className="grid size-10 place-items-center rounded-xl bg-fg font-mono text-[13px] font-semibold tracking-tight text-bg"
         >
           {site.initials}
-        </a>
+        </Link>
 
         <ul className="ml-3 hidden items-center gap-1 md:flex">
           {navLinks.map((link) => (
             <li key={link.href}>
-              <a
+              <Link
                 href={link.href}
                 className="rounded-lg px-3 py-2 text-[15px] text-muted transition-colors hover:text-fg"
               >
                 {link.label}
-              </a>
+              </Link>
             </li>
           ))}
         </ul>

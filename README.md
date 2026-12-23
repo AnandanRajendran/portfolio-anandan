@@ -7,7 +7,7 @@ My portfolio site. It shows four data projects, the tools behind them, and where
 | Project | What it does | Built with |
 |---|---|---|
 | Sreedhareeyam data warehouse | Brings SAP HANA finance data and MongoDB hospital records into one governed warehouse. Client work, led at Faircode. | ClickHouse, Superset, SAP HANA, MongoDB |
-| [TradeFlow](https://github.com/AnandanRajendran/tradeflow) | Streams live Coinbase trades and stores each one exactly once. | Python, Kafka, PostgreSQL, Streamlit |
+| [TradeFlow](https://github.com/AnandanRajendran/tradeflow) | Streams live Coinbase trades and stores each trade once, even after a replay. | Python, Kafka, PostgreSQL, Streamlit |
 | Regional-language PDF pipeline | Turns scanned PDFs into tested warehouse tables. | Python, Airflow, dbt, Snowflake, S3, Power BI |
 | [AI News Analyst Agent](https://github.com/AnandanRajendran/The-Analyst-Agent) | Tracks AI startup news and filters out the hype. | n8n, Gemini 2.0 Flash, Google Sheets |
 

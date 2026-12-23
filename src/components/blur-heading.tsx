@@ -3,11 +3,19 @@
 import { motion, useReducedMotion } from "motion/react";
 
 // Section heading that un-blurs word by word as it scrolls into view.
-export function BlurHeading({ text, className = "" }: { text: string; className?: string }) {
+export function BlurHeading({
+  text,
+  className = "",
+  as: Tag = "h2",
+}: {
+  text: string;
+  className?: string;
+  as?: "h1" | "h2";
+}) {
   const reduce = useReducedMotion();
   const words = text.split(" ");
   return (
-    <h2 className={`text-[clamp(2.1rem,5.5vw,4rem)] font-semibold leading-[1.05] tracking-[-0.04em] ${className}`}>
+    <Tag className={`text-[clamp(2.1rem,5.5vw,4rem)] font-semibold leading-[1.05] tracking-[-0.04em] ${className}`}>
       {words.map((word, i) => (
         <motion.span
           key={`${word}-${i}`}
@@ -20,6 +28,6 @@ export function BlurHeading({ text, className = "" }: { text: string; className?
           {i < words.length - 1 ? `${word} ` : word}
         </motion.span>
       ))}
-    </h2>
+    </Tag>
   );
 }

@@ -12,6 +12,7 @@ export type Project = {
   facts: string[];
   stack: string[];
   link?: { label: string; href: string };
+  caseStudy?: string;
   note?: string;
 };
 
@@ -39,15 +40,16 @@ export const projects: Project[] = [
     tab: "TradeFlow",
     title: "TradeFlow",
     overlay: "Market data, as it happens.",
-    problem: "Stream live Coinbase trades, store each one exactly once, and show when data goes stale.",
+    problem: "Stream live Coinbase trades, store each trade once even after a replay, and show when data goes stale.",
     role: "Personal project",
     facts: [
-      "Caught up 900 queued records in 6.80 s after a consumer pause",
+      "Caught up 900 queued records in 6.80\u00a0s after a consumer pause",
       "Replayed 1,000 records from Kafka with identical totals",
       "Dashboard tracks consumer lag and trade freshness",
     ],
     stack: ["Python", "Kafka", "PostgreSQL", "Streamlit"],
     link: { label: "View on GitHub", href: "https://github.com/AnandanRajendran/tradeflow" },
+    caseStudy: "/work/tradeflow",
   },
   {
     id: "pdf",
