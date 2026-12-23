@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Anandan Rajendran - Data Engineer
 
-## Getting Started
+My portfolio site. It shows four data projects, the tools behind them, and where I've worked.
 
-First, run the development server:
+## Projects on the site
+
+| Project | What it does | Built with |
+|---|---|---|
+| Sreedhareeyam data warehouse | Brings SAP HANA finance data and MongoDB hospital records into one governed warehouse. Client work, led at Faircode. | ClickHouse, Superset, SAP HANA, MongoDB |
+| [TradeFlow](https://github.com/AnandanRajendran/tradeflow) | Streams live Coinbase trades and stores each one exactly once. | Python, Kafka, PostgreSQL, Streamlit |
+| Regional-language PDF pipeline | Turns scanned PDFs into tested warehouse tables. | Python, Airflow, dbt, Snowflake, S3, Power BI |
+| [AI News Analyst Agent](https://github.com/AnandanRajendran/The-Analyst-Agent) | Tracks AI startup news and filters out the hype. | n8n, Gemini 2.0 Flash, Google Sheets |
+
+The project screens on the site are coded mock-ups with sample data. No client data is in this repo.
+
+## How it's built
+
+Next.js 16, React 19, TypeScript, Tailwind CSS 4 and Motion.
+
+- The results in the SQL card come from real queries, run in SQLite by `scripts/gen_sql_demos.py`.
+- Site content lives in `src/content`, separate from the components.
+- Dark and light themes, with a reduced-motion version of the animations.
+
+## Run it locally
+
+Needs Node.js 20.9 or later.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Contact
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+[LinkedIn](https://www.linkedin.com/in/anandanrajendran/) or anandanr780@gmail.com
