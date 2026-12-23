@@ -66,16 +66,14 @@ export const toolchain: Stage[] = [
   },
 ];
 
+// Tools without a project on this page. Shown as one line under the stack cards.
+export const alsoUsed = "Docker, Git, AWS (S3, EC2, Lambda, IAM), SQLAlchemy, PyTest, MySQL";
+
 export const certificates = [
   {
     name: "SQL (Advanced)",
     issuer: "HackerRank, verified",
     href: "https://www.hackerrank.com/certificates/5053e93bafaf",
-  },
-  {
-    name: "Python (Basic)",
-    issuer: "HackerRank, verified",
-    href: "https://www.hackerrank.com/certificates/d25b6e3080d2",
   },
   { name: "Data Analytics Traineeship", issuer: "Maiyyam" },
 ] as const;

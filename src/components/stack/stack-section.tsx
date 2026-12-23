@@ -3,7 +3,7 @@ import { CertsCard } from "@/components/stack/certs-card";
 import { SqlCard } from "@/components/stack/sql-card";
 import { TestsCard } from "@/components/stack/tests-card";
 import { ToolchainCard } from "@/components/stack/toolchain-card";
-import { ToolingStrip } from "@/components/stack/tooling-strip";
+import { alsoUsed } from "@/content/stack";
 
 export function StackSection() {
   return (
@@ -12,7 +12,7 @@ export function StackSection() {
         <BlurHeading text="The stack behind the work." />
       </div>
 
-      {/* Desktop: SQL wide + toolchain tall, tests and certs under SQL, tooling strip full width.
+      {/* Desktop: SQL wide + toolchain tall, tests and certs under SQL.
           Below lg: one column (md: tests and certs side by side). */}
       <div className="mt-14 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-12">
         <div className="md:col-span-2 lg:col-span-7">
@@ -27,10 +27,11 @@ export function StackSection() {
         <div className="lg:col-span-3">
           <CertsCard />
         </div>
-        <div className="md:col-span-2 lg:col-span-12">
-          <ToolingStrip />
-        </div>
       </div>
+
+      <p className="mx-auto mt-8 max-w-[65ch] text-center text-[15px] leading-relaxed text-muted">
+        <span className="font-medium text-fg">Also used:</span> {alsoUsed}
+      </p>
     </section>
   );
 }

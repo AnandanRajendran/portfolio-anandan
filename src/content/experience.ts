@@ -28,8 +28,8 @@ export const roles: Role[] = [
   },
   {
     dates: "Apr 2025 - Nov 2025",
-    org: "Freelance",
-    title: "Data and automation projects",
+    org: "Independent projects",
+    title: "Data and automation",
     lines: [
       "Built an AI news analyst in n8n that uses Gemini 2.0 Flash to drop marketing hype and log sentiment and category to Google Sheets.",
     ],

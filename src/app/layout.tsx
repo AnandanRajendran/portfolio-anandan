@@ -13,10 +13,16 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const title = "Anandan Rajendran - Data Engineer";
+const description =
+  "Data Engineer in Kochi building warehouses, pipelines and dashboards with ClickHouse, Snowflake, Airflow and dbt.";
+
+// The preview image comes from opengraph-image.tsx.
 export const metadata: Metadata = {
-  title: "Anandan Rajendran - Data Engineer",
-  description:
-    "Data Engineer in Kochi building warehouses, pipelines and dashboards with ClickHouse, Snowflake, Airflow and dbt.",
+  title,
+  description,
+  openGraph: { title, description, type: "website", siteName: "Anandan Rajendran", locale: "en_IN" },
+  twitter: { card: "summary_large_image", title, description },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
