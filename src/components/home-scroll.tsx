@@ -39,24 +39,30 @@ export function HomeScroll() {
     };
     document.addEventListener("click", onClick, { capture: true });
 
-    // Once the page has settled, tidy an incoming /#section address.
+    // Wait for the page to finish loading. Switching restore back on any earlier
+    // makes the browser jump to the old position after a refresh.
     let timer: number | undefined;
     const settle = () => {
-      timer = window.setTimeout(dropHash, 300);
+      timer = window.setTimeout(() => {
+        rememberPosition();
+        dropHash();
+      }, 300);
     };
     if (document.readyState === "complete") settle();
     else window.addEventListener("load", settle, { once: true });
 
-    rememberPosition();
+    // Back can bring the page out of the browser's memory, where load does not fire again.
+    const onPageShow = (e: PageTransitionEvent) => {
+      if (e.persisted) rememberPosition();
+    };
     window.addEventListener("pagehide", forgetPosition);
-    // Fires when Back brings the page out of the browser's memory.
-    window.addEventListener("pageshow", rememberPosition);
+    window.addEventListener("pageshow", onPageShow);
 
     return () => {
       document.removeEventListener("click", onClick, { capture: true });
       window.removeEventListener("load", settle);
       window.removeEventListener("pagehide", forgetPosition);
-      window.removeEventListener("pageshow", rememberPosition);
+      window.removeEventListener("pageshow", onPageShow);
       window.clearTimeout(timer);
     };
   }, []);
