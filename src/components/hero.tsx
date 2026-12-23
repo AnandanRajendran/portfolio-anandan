@@ -87,14 +87,16 @@ export function Hero() {
             <ArrowRight weight="bold" className="size-4" />
           </span>
         </a>
-        <a
-          href={site.resume}
-          download="Anandan_Rajendran_Resume.pdf"
-          className="inline-flex items-center gap-2 rounded-full border border-line bg-card px-5 py-3 text-[15px] font-medium text-fg transition-colors hover:bg-card-2 active:scale-[0.98]"
-        >
-          Résumé
-          <DownloadSimple weight="bold" className="size-4" />
-        </a>
+        {site.showResume && (
+          <a
+            href={site.resume}
+            download="Anandan_Rajendran_Resume.pdf"
+            className="inline-flex items-center gap-2 rounded-full border border-line bg-card px-5 py-3 text-[15px] font-medium text-fg transition-colors hover:bg-card-2 active:scale-[0.98]"
+          >
+            Résumé
+            <DownloadSimple weight="bold" className="size-4" />
+          </a>
+        )}
       </FadeUp>
 
       <div className="mt-16 flex w-full justify-center sm:mt-20">

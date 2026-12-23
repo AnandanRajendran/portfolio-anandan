@@ -9,7 +9,7 @@ export function ContactSection() {
   const links = [
     { label: "LinkedIn", href: site.linkedin, icon: LinkedinLogo, external: true },
     { label: "GitHub", href: site.github, icon: GithubLogo, external: true },
-    { label: "Résumé", href: site.resume, icon: FileArrowDown, download: true },
+    ...(site.showResume ? [{ label: "Résumé", href: site.resume, icon: FileArrowDown, download: true }] : []),
   ];
 
   return (
